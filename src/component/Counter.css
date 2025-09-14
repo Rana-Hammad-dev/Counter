@@ -1,0 +1,29 @@
+.counter {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 3em;
+}
+
+.counter h1 {
+    margin: 0;
+    padding: 0;
+}
+
+.counter div {
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.counter button {
+    width: 200px;
+    height: 40px;
+    background-color: #B593FF;
+    color: white;
+    border: none;
+    border-radius: 7px;
+}
